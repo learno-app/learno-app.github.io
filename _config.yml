@@ -1,0 +1,11 @@
+# Public legal pages for Learno (A7), served by GitHub Pages from the public
+# `learno-app/learno-app.github.io` repository. Source of truth: docs/site/ in the app repo;
+# publish with tool/publish_site.sh. The app links to /<lang>/privacy/.
+title: Learno
+description: Privacy policy and account deletion for the Learno app
+theme: jekyll-theme-primer
+
+contact_email: imangalijust5@gmail.com
+effective_date_en: December 15, 2026
+effective_date_ru: 15 декабря 2026 г.
+effective_date_kk: 2026 жылғы 15 желтоқсан
