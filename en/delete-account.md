@@ -13,7 +13,7 @@ The Learno app ·
 ## In the app — fastest
 
 1. Open Learno and sign in.
-2. Go to **Profile → Settings → Delete account**.
+2. Go to **Profile → Settings → Account → Delete account**.
 3. Confirm.
 
 Your account is deleted immediately.
@@ -28,10 +28,11 @@ done.
 ## What is deleted
 
 - your account (email, password, Google link);
-- your profile: name, username, avatar, settings;
+- your profile: name, username, avatar, background, settings;
 - decks, cards, review history and statistics;
 - friends, requests, nudges, high fives, shared streaks, challenges, the
   activity feed, card votes;
+- decks you published, your reports and the list of people you blocked;
 - push notification tokens, the record of friend notifications and the AI
   request counter.
 
@@ -39,7 +40,9 @@ done.
 
 - crash reports in Firebase Crashlytics — up to 90 days; they contain none
   of your study data;
-- AI requests at Anthropic — for a limited time under Anthropic's terms.
+- AI requests at Anthropic — for a limited time under Anthropic's terms;
+- copies of your published decks held by people who have already added them.
+  The title of such a copy may contain your username.
 
 Data on your phone is removed together with the app.
 
